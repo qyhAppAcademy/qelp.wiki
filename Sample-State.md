@@ -24,7 +24,7 @@
                 address: "956 2nd Ave",
                 city: "New York",
                 state: "NY",
-                zipCode: "10022",
+                zipcode: "10022",
                 lat: 40.75690682113099,
                 lng: -73.9681106011966,
                 open: "08:00:00",
@@ -70,7 +70,8 @@
             }
         },
         ui: {
-            loading: true / false
+            loading: true/false,
+            modal: true/false
         },
         errors: {
             login: ["Incorrect email/password"],
