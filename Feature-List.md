@@ -9,7 +9,7 @@
 * Users can view a specific business's data, such as location, hours, price, reviews/ratings, and etc.
 
 ## 4. Search/Filters (12/10/2022, 3 days)
-* Users can search/filter businesses, based on search query, business type, and location.
+* Users can search/filter businesses, based on search query, category, and location.
 
 ## 5. Reviews/Ratings - CRUD (12/12/2022, 2 days)
 For a specific business,
