@@ -12,7 +12,7 @@
 
 + index on ```session_token, unique: true```
 + index on ```email, unique: true```
-+ ```has_many reviews```
++ ```has_many :reviews```
 
 ## ```businesses```
 | Column Name        | Data Type | Details               |
@@ -35,7 +35,8 @@
 | ```updated_at```   | datetime  | not null              |
 
 + index on ```name```
-+ ```has_many reviews```
++ ```has_many :reviews```
++ ```has_many :images, :as => :imageable```
 
 ## ```reviews```
 | Column Name       | Date Type | Details                        |
@@ -51,5 +52,19 @@
 + ```business_id``` references ```businesses```
 + ```user_id``` references ```users```
 + index on ```[:business_id, :user_id], unique: true```
-+ ```belongs_to business```
-+ ```belongs_to user```
++ ```belongs_to :business```
++ ```belongs_to :user```
++ ```has_many :images, :as => :imageable```
+
+## ```images```
+| Column Name          | Date Type | Details               |
+|----------------------|-----------|-----------------------|
+| ```id```             | integer   | not null, primary key |
+| ```imageable_id```   | integer   | not null, foreign key |
+| ```imageable_type``` | string    | not null              |
+| ```url```            | string    | not null              |
+| ```created_at```     | datetime  | not null              |
+| ```updated_at```     | datetime  | not null              |
+
++ ```imageable_id``` references ```imageable```
++ ```belongs_to :imageable, :polymorphic => true```
