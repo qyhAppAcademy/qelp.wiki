@@ -9,7 +9,10 @@
 | ```last_name```       | string    | not null                  |
 | ```created_at```      | datetime  | not null                  |
 | ```updated_at```      | datetime  | not null                  |
-- a ```user``` has many ```reviews```
+
++ index on ```session_token, unique: true```
++ index on ```email, unique: true```
++ ```has_many reviews```
 
 ## ```businesses```
 | Column Name        | Data Type | Details               |
@@ -30,7 +33,9 @@
 | ```website```      | string    |                       |
 | ```created_at```   | datetime  | not null              |
 | ```updated_at```   | datetime  | not null              |
-- a ```business``` has many ```reviews``` 
+
++ index on ```name```
++ ```has_many reviews```
 
 ## ```reviews```
 | Column Name       | Date Type | Details                        |
@@ -42,5 +47,9 @@
 | ```body```        | string    | not null                       |
 | ```created_at```  | datetime  | not null                       |
 | ```updated_at```  | datetime  | not null                       |
-- a ```review``` belongs to one ```user``` 
-- a ```review``` belongs to one ```business``` 
+
++ index on ```[:business_id, :user_id], unique: true```
++ ```business_id``` references ```businesses```
++ ```user_id``` references ```users```
++ ```belongs_to business```
++ ```belongs_to user```
