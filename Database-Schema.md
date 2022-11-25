@@ -48,8 +48,8 @@
 | ```created_at```  | datetime  | not null                       |
 | ```updated_at```  | datetime  | not null                       |
 
-+ index on ```[:business_id, :user_id], unique: true```
 + ```business_id``` references ```businesses```
 + ```user_id``` references ```users```
++ index on ```[:business_id, :user_id], unique: true```
 + ```belongs_to business```
 + ```belongs_to user```
