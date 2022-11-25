@@ -6,7 +6,7 @@
 * Users can't use certain features without logging in
 
 ## 3. Business Page (12/07/2022, 3 days)
-* Users can view a specific business's data, such as location, hours, prices, reviews/ratings, and etc.
+* Users can view a specific business's data, such as location, hours, price, reviews/ratings, and etc.
 
 ## 4. Search/Filters (12/10/2022, 3 days)
 * Users can search/filter businesses, based on search query, business type, and location.
