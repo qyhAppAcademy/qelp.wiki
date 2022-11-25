@@ -1,6 +1,3 @@
-# Qelp
-A Yelp clone, an online review site on which customers share their experiences, helping others make informed decisions about businesses.
-
 ## 1) Hosting on Render (12/02/2022)
 
 ## 2) New account creation, login, and guest/demo login (12/04/2022, 2 days)
