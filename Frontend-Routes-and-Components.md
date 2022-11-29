@@ -1,27 +1,26 @@
-- ```/```
-  - ```Homepage```
-- ```/login```
-  - ```LoginForm```
-- ```/signup```
-  - ```SignupForm```
++ `/`
+  + `Homepage`
++ `/login`
+  + `SessionForm`
++ `/signup`
+  + `SessionForm`
 
-- ```/users/:user_id/reviews```
-  - ```UserReviewsIndex```
-    - ```UserReviewsIndexItem```
-- ```/businesses```
-  - ```BusinessesIndex```
-    - ```BusinessIndexItem```
-    - ```Map```
-- ```/businesses/:id```
-  - ```BusinessComponent```
-    - ```LocationHour```
-      - ```Map```
-      - ```Hours```
-    - ```ReviewsIndex```
-      - ```ReviewsIndexItem```
-- ```/businesses/:businessId/reviews/new```
-  - ```ReviewForm```
-- ```/reviews/:reviewId```
-  - ```ShowReviewForm```
-- ```/reviews/:reviewId/edit```
-  - ```EditReviewForm```
++ `/businesses`
+  + `BusinessIndex`
+    + `BusinessIndexItem`
+  + `Map`
+
++ `/businesses/:businessId`
+  + `BusinessShow`
+    + `BusinessProfile`
+    + `ReviewIndex`
+      + `ReviewIndexItem`
+    + `ReviewForm`
+    + `Map`
+
++ `/users/:userId`
+  + `UserShow`
+    + `UserProfile`
+    + `ReviewIndex`
+      + `ReviewIndexItem`
+    + `ReviewForm`
