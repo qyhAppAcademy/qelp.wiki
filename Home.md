@@ -11,7 +11,7 @@ Schema of the PostgreSQL database
 ## [Sample State](https://github.com/qyhAppAcademy/qelp/wiki/Sample-State)
 State sample at frontend
 
-## [Frontend Routes](https://github.com/qyhAppAcademy/qelp/wiki/Frontend-Routes)
+## [Frontend Routes and Components](https://github.com/qyhAppAcademy/qelp/wiki/Frontend-Routes)
 Routes a user can navigate to on the website
 
 ## [Backend Routes](https://github.com/qyhAppAcademy/qelp/wiki/Backend-Routes)
