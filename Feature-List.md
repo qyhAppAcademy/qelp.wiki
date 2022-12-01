@@ -1,4 +1,4 @@
-Qelp is a website that allows users to search for businesses in a specified location and leave reviews and ratings for those businesses.
+Qelp provides functionalities that allow users to search or filter businesses based on search query, category, and/or location, and to leave reviews and ratings for those businesses.
 
 ## 1. Hosting on Render (12/02/2022)
 
