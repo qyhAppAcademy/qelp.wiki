@@ -16,6 +16,3 @@ Routes a user can navigate to on the website
 
 ## [Backend Routes](https://github.com/qyhAppAcademy/qelp/wiki/Backend-Routes)
 Backend API Routes called for CRUD functionality
-
-## [Wireframes](https://github.com/qyhAppAcademy/qelp/wiki/Wireframes)
-High level mock ups of each page
