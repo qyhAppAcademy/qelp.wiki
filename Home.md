@@ -1,7 +1,6 @@
-# Welcome to the Qelp wiki!
+# Welcome to the Qelp[Placeholder for the live site] wiki!
 
 Qelp, a [Yelp](https://www.yelp.com/) clone, an online review site on which customers share their experiences, helping others make informed decisions about businesses.
-* [Placeholder for the live site]
 
 ## [Feature List](https://github.com/qyhAppAcademy/qelp/wiki/Feature-List)
 List of features needed for the minimum viable product (MVP)
